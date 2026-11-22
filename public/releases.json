@@ -1,12 +1,12 @@
 {
 	"kazumi": {
-		"tag": "2.4.5",
+		"tag": "2.4.6",
 		"repo": "Predidit/Kazumi",
-		"timestamp": "2026-11-21T06:02:58.404Z"
+		"timestamp": "2026-11-22T05:45:25.110Z"
 	},
 	"ohos": {
-		"tag": "2.4.1",
+		"tag": "2.4.5",
 		"repo": "ErBWs/Kazumi",
-		"timestamp": "2026-11-21T06:02:58.404Z"
+		"timestamp": "2026-11-22T05:45:25.110Z"
 	}
 }
